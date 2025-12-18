@@ -1,0 +1,148 @@
+2025-12-18T10:58:40.071747800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T10:58:40.071747800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T10:58:40.071747800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T10:58:45.824843300 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T10:58:45.824843300 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T10:58:48.718730400 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T10:58:48.718730400 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T10:58:48.718730400 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T10:58:52.670522600 | CREATE | C:\Users\Vagos\Desktop\test2\tekst.txt
+2025-12-18T10:58:52.670522600 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T10:58:52.670522600 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T10:58:52.670522600 | CREATE | C:\Users\Vagos\Desktop\test2\tekst.txt
+2025-12-18T10:58:52.670522600 | CREATE | C:\Users\Vagos\Desktop\test2\tekst.txt
+2025-12-18T10:59:01.629831100 | MODIFY | C:\Users\Vagos\Desktop\test2\tekst.txt
+2025-12-18T10:59:01.629831100 | MODIFY | C:\Users\Vagos\Desktop\test2\tekst.txt
+2025-12-18T10:59:35.520766300 | CREATE | C:\Users\Vagos\Desktop\test2\hq720.jpg
+2025-12-18T10:59:35.520766300 | CREATE | C:\Users\Vagos\Desktop\test2\hq720.jpg
+2025-12-18T10:59:35.520766300 | CREATE | C:\Users\Vagos\Desktop\test2\hq720.jpg
+2025-12-18T11:00:11.860212300 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T11:00:11.860212300 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T11:00:15.745920300 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T11:00:15.745920300 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T11:00:15.745920300 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy Dokument tekstowy.txt
+2025-12-18T11:00:17.982371800 | DELETE | C:\Users\Vagos\Desktop\test2\tekst.txt
+2025-12-18T11:00:17.982371800 | DELETE | C:\Users\Vagos\Desktop\test2\tekst.txt
+2025-12-18T11:00:20.431555700 | DELETE | C:\Users\Vagos\Desktop\test2\hq720.jpg
+2025-12-18T11:00:20.431555700 | DELETE | C:\Users\Vagos\Desktop\test2\hq720.jpg
+2025-12-18T11:00:20.431555700 | DELETE | C:\Users\Vagos\Desktop\test2\hq720.jpg
+2025-12-18T11:05:03.965479 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T11:05:03.965479 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T11:05:15.990227800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder — skrót .lnk
+2025-12-18T11:05:15.990227800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder — skrót .lnk
+2025-12-18T11:05:15.990227800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy folder — skrót .lnk
+2025-12-18T11:05:15.991289600 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy folder — skrót .lnk
+2025-12-18T11:05:15.991289600 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy folder — skrót .lnk
+2025-12-18T11:05:23.047172600 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T11:05:23.047172600 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T11:05:23.047172600 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy folder
+2025-12-18T11:05:23.050479 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy folder — skrót .lnk
+2025-12-18T11:05:23.050479 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy folder — skrót .lnk
+2025-12-18T11:06:58.409323400 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.409323400 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.409323400 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.412770600 | CREATE | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.412770600 | CREATE | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.412770600 | MODIFY | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.412770600 | MODIFY | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.412770600 | MODIFY | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.413772600 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.413772600 | MODIFY | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.413772600 | MODIFY | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.414776700 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.413772600 | MODIFY | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.413772600 | MODIFY | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.413772600 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.413772600 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.414776700 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.414776700 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\~owy skrót.tmp
+2025-12-18T11:06:58.414776700 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.414776700 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.414776700 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.414776700 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:06:58.414776700 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk~RF7a5cb5.TMP
+2025-12-18T11:07:00.926711900 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:07:00.926711900 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy skrót.lnk
+2025-12-18T11:07:06.180293800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:07:06.180293800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:07:06.180293800 | CREATE | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:07:06.183998700 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:07:06.183998700 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:07:06.183998700 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:07:06.183998700 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:07:06.183998700 | MODIFY | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:09:15.619303900 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:09:15.619303900 | DELETE | C:\Users\Vagos\Desktop\test2\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:11:39.574568 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:11:39.574568 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:11:39.574568 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:11:51.925340900 | DELETE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:11:51.925340900 | DELETE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:12:06.257490100 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.257490100 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.257490100 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.261395100 | CREATE | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.261395100 | CREATE | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.261395100 | MODIFY | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.261395100 | MODIFY | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.261395100 | MODIFY | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.261395100 | MODIFY | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.261395100 | MODIFY | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.262552800 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.261395100 | MODIFY | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.263576100 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.261395100 | MODIFY | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.262552800 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.262552800 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.262552800 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.262552800 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.262552800 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.262552800 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.262552800 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.262552800 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.262552800 | DELETE | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.262552800 | DELETE | C:\Users\Vagos\Desktop\test\~owy skrót.tmp
+2025-12-18T11:12:06.263576100 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.263576100 | CREATE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.263576100 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.263576100 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:06.263576100 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:06.263576100 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk~RF7f0f48.TMP
+2025-12-18T11:12:07.805749200 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:07.805749200 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:07.805749200 | DELETE | C:\Users\Vagos\Desktop\test\Nowy skrót.lnk
+2025-12-18T11:12:13.476675300 | CREATE | C:\Users\Vagos\Desktop\test\Nowy Obraz — mapa bitowa.bmp
+2025-12-18T11:12:13.476675300 | CREATE | C:\Users\Vagos\Desktop\test\Nowy Obraz — mapa bitowa.bmp
+2025-12-18T11:12:16.843972300 | DELETE | C:\Users\Vagos\Desktop\test\Nowy Obraz — mapa bitowa.bmp
+2025-12-18T11:12:16.843972300 | DELETE | C:\Users\Vagos\Desktop\test\Nowy Obraz — mapa bitowa.bmp
+2025-12-18T11:12:16.843972300 | DELETE | C:\Users\Vagos\Desktop\test\Nowy Obraz — mapa bitowa.bmp
+2025-12-18T11:12:22.210266500 | CREATE | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:22.210266500 | CREATE | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:22.211394200 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:22.211394200 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:22.211394200 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:22.211394200 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:22.211394200 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:31.223248800 | DELETE | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:31.223248800 | DELETE | C:\Users\Vagos\Desktop\test\Nowy Archiwum WinRARa (ZIP).zip
+2025-12-18T11:12:31.223248800 | CREATE | C:\Users\Vagos\Desktop\test\plik testowy.zip
+2025-12-18T11:12:31.223248800 | CREATE | C:\Users\Vagos\Desktop\test\plik testowy.zip
+2025-12-18T11:12:31.223248800 | CREATE | C:\Users\Vagos\Desktop\test\plik testowy.zip
+2025-12-18T11:12:40.528161200 | DELETE | C:\Users\Vagos\Desktop\test\plik testowy.zip
+2025-12-18T11:12:40.528161200 | DELETE | C:\Users\Vagos\Desktop\test\plik testowy.zip
+2025-12-18T11:14:29.505068200 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:14:29.505068200 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:14:29.505068200 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder
+2025-12-18T11:14:32.063611400 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder — kopia
+2025-12-18T11:14:32.063611400 | CREATE | C:\Users\Vagos\Desktop\test\Nowy folder — kopia
+2025-12-18T11:14:32.063611400 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy folder — kopia
+2025-12-18T11:14:32.063611400 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy folder — kopia
+2025-12-18T11:14:32.063611400 | MODIFY | C:\Users\Vagos\Desktop\test\Nowy folder — kopia
